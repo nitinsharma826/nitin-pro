@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nitin's Home Page</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <nav class="nav-menu">
+        <a href="#" aria-current="page">Home</a>
+        <a href="#about-me">About Me</a>
+        <a href="#">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <h1 id="main-title">Welcome to nitin's Profile</h1>
+
+    <div class="content-wrapper">
+        <div class="card">
+            <h2>First Part</h2>
+            <p>
+                Hello! I am Nitin Sharma. i am student WEB at Seoul Theological University in 2026. I
+                love learning new things and helping students discover the magic of coding. Beyond academics, I enjoy
+                photography, skiing, singing in a choir, and playing the piano and haegeum. I am also passionate about
+                databases, AI, coding, traveling, riding motorbikes, and driving. In everything I do, I always pursue
+                efficiency.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3 class="h1">Class Selector Example</h3>
+            <h2>Second Part</h2>
+            <p>
+                Here's a picture of me: <br>
+                <img src="imges/profile.png" alt="This is a happy handsome guy" class="profile-img-buggy"
+                    style="border-radius: 12px; max-width: 200px; height: auto; box-shadow: 0 4px 10px rgba(0,0,0,0.3);" />
+            </p>
+        </div>
+
+        <div class="card" id="about-me">
+            <h2>My Hobbies & Gallery</h2>
+            
+            <div class="gallery">
+                <div id="hobby-text" class="box" style="margin-bottom: 15px;"><p>I enjoy Photography.</p></div>
+                <img id="gallery-img" src="https://picsum.photos/id/1018/400/250" alt="Hobby Image">
+                <br>
+                <button id="next-btn">Next</button>
+            </div>
+        </div>
+    </div>
+
+    <hr />
+    <h2 id="contact">Leave a Message</h2>
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Your name" />
+        <br />
+        <label>Email: </label>
+        <input type="email" placeholder="Your email" value="your@gmail.com" />
+        <label>Message: </label>
+        <br />
+        <textarea rows="5" cols="50" placeholder="Say anything..."></textarea>
+        <br />
+        <button type="submit">Send Message</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
